@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Geraldyne Garcia · Ingeniera Frontend / Fullstack",
+    "description": "Ingeniera Frontend / Fullstack con más de 6 años construyendo plataformas fintech y crypto con Next.js, React, Vue y TypeScript."
+  },
+  "nav": {
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "about": "Sobre mí",
+    "stack": "Stack",
+    "contact": "Contacto",
+    "openMenu": "Menú",
+    "closeMenu": "Cerrar"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Geraldyne Garcia",
+    "role": "Ingeniera Frontend / Fullstack",
+    "location": "Dubái, EAU",
+    "intro": "Construyo frontends inteligentes y escalables con frameworks modernos. Enfocada en el rendimiento, la usabilidad y una arquitectura limpia.",
+    "cta": "Ver proyectos"
+  },
+  "projects": {
+    "title": "Trabajos seleccionados",
+    "subtitle": "Cosas que he construido",
+    "view": "Ver proyecto",
+    "newTab": "se abre en una pestaña nueva"
+  },
+  "detail": {
+    "back": "Todos los proyectos",
+    "role": "Mi rol",
+    "overview": "Descripción",
+    "contribution": "Qué hice",
+    "contributionFrontend": "Qué hice en el frontend",
+    "backend": "Qué hice en WordPress",
+    "highlights": "Qué incluye",
+    "flow": "Cómo funciona",
+    "screens": "Pantallas",
+    "previousScreen": "Pantalla anterior",
+    "nextScreen": "Pantalla siguiente",
+    "scrollHint": "Desplázate dentro del marco para ver la página completa",
+    "next": "Siguiente proyecto"
+  },
+  "experience": {
+    "title": "Dónde he trabajado",
+    "subtitle": "Más de 6 años construyendo para la web"
+  },
+  "about": {
+    "title": "Un poco sobre mí",
+    "subtitle": "Código con cuidado",
+    "paragraphs": [
+      "Soy Ingeniera Frontend / Fullstack, venezolana y radicada en Dubái, con más de 6 años construyendo aplicaciones web rápidas y escalables para plataformas fintech y crypto.",
+      "Trabajo con Next.js, React, Vue, TypeScript y Laravel, y me importan los detalles: interfaces limpias, SEO, arquitecturas multilenguaje y productos fáciles de mantener.",
+      "Disfruto trabajar de cerca con producto, diseño, backend y marketing para convertir ideas en cosas que la gente realmente usa."
+    ]
+  },
+  "stack": {
+    "title": "Con qué trabajo",
+    "subtitle": "Herramientas en las que confío"
+  },
+  "contact": {
+    "title": "Hablemos",
+    "subtitle": "Abierta a nuevas oportunidades",
+    "text": "Busco un rol Frontend / Fullstack en Dubái, presencial o remoto. Si quieres que trabajemos juntos, me encantará saber de ti.",
+    "emailLabel": "Correo",
+    "linkedinLabel": "LinkedIn"
+  },
+  "footer": {
+    "rights": "Hecho con Next.js · Fuji aprobó"
+  }
+}

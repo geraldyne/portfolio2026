@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #FFFFFF;
+  --color-ink: #2E2320;
+  --color-coral: #F4A09A;
+  --color-blush: #E8A0A8;
+  --color-terracotta: #D9482B;
+  --color-mustard: #E9B949;
+  --color-moss: #5E8C3A;
+  --color-sage: #A7C4A0;
+  --color-cobalt: #2F5BD3;
+}
+
+@theme inline {
+  --font-display: var(--font-inter);
+  --font-hand: var(--font-caveat);
+  --font-body: var(--font-dm);
+}

@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Geraldyne Garcia · Frontend / Fullstack Engineer",
+    "description": "Frontend / Fullstack Engineer with 6+ years building fintech and crypto platforms with Next.js, React, Vue and TypeScript."
+  },
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "about": "About",
+    "stack": "Stack",
+    "contact": "Contact",
+    "openMenu": "Menu",
+    "closeMenu": "Close"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Geraldyne Garcia",
+    "role": "Frontend / Fullstack Engineer",
+    "location": "Dubai, UAE",
+    "intro": "I build smart, scalable frontends using modern frameworks. Focused on performance, usability, and clean architecture.",
+    "cta": "View projects"
+  },
+  "projects": {
+    "title": "Selected work",
+    "subtitle": "Things I've built",
+    "view": "View project",
+    "newTab": "opens in a new tab"
+  },
+  "detail": {
+    "back": "All projects",
+    "role": "My role",
+    "overview": "Overview",
+    "contribution": "What I did",
+    "contributionFrontend": "What I did in the frontend",
+    "backend": "What I did in WordPress",
+    "highlights": "What it includes",
+    "flow": "How it works",
+    "screens": "Screens",
+    "previousScreen": "Previous screen",
+    "nextScreen": "Next screen",
+    "scrollHint": "Scroll inside the frame to see the full page",
+    "next": "Next project"
+  },
+  "experience": {
+    "title": "Where I've worked",
+    "subtitle": "6+ years building for the web"
+  },
+  "about": {
+    "title": "A bit about me",
+    "subtitle": "Code with care",
+    "paragraphs": [
+      "I'm a Frontend / Fullstack Engineer from Venezuela, based in Dubai, with 6+ years of experience building fast, scalable web applications for fintech and crypto platforms.",
+      "I work with Next.js, React, Vue, TypeScript and Laravel, and I care about the details: clean interfaces, SEO, multilingual architectures and products that are easy to maintain.",
+      "I enjoy working closely with product, design, backend and marketing teams to turn ideas into things people actually use."
+    ]
+  },
+  "stack": {
+    "title": "What I work with",
+    "subtitle": "Tools I trust"
+  },
+  "contact": {
+    "title": "Let's talk",
+    "subtitle": "Open to new opportunities",
+    "text": "I'm looking for a Frontend / Fullstack role in Dubai, on-site or remote. If you'd like to work together, I'd love to hear from you.",
+    "emailLabel": "Email",
+    "linkedinLabel": "LinkedIn"
+  },
+  "footer": {
+    "rights": "Built with Next.js · Fuji approved"
+  }
+}
