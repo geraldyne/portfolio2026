@@ -14,7 +14,7 @@ type Props = {
 };
 
 const EMAIL = 'geraldynegarcia@gmail.com';
-const LINKEDIN = 'https://www.linkedin.com/in/geraldyne-garcia';
+const LINKEDIN = 'https://www.linkedin.com/in/geraldyne-garc%C3%ADa';
 
 export function Contact({ text, emailLabel, linkedinLabel }: Props) {
   const root = useRef<HTMLDivElement>(null);
